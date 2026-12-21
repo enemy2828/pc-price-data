@@ -1,16 +1,71 @@
 {
   "checked_date": "2026-12-21",
   "items": [
-    {"name": "DDR5 16GB", "target_jpy": 20000, "current_jpy": 36500, "source": "価格.com/アーキサイト"},
-    {"name": "DDR5 32GB", "target_jpy": 30000, "current_jpy": 69480, "source": "価格.com/ソフマップ"},
-    {"name": "DDR5 64GB", "target_jpy": 50000, "current_jpy": 159980, "source": "価格.com/ドスパラ"},
-    {"name": "SSD 1TB", "target_jpy": 18000, "current_jpy": 20108, "source": "AliExpress EDILOCA公式（税込み表示なし）"},
-    {"name": "SSD 2TB", "target_jpy": 20000, "current_jpy": 38352, "source": "AliExpress EDILOCA公式（税込み表示なし）"},
-    {"name": "SSD 4TB", "target_jpy": 40000, "current_jpy": 71800, "source": "AliExpress EDILOCA公式（税込み表示なし）"},
-    {"name": "RX 9070", "target_jpy": 90000, "current_jpy": 129980, "source": "価格.com/PC IDEA"},
-    {"name": "RX 9070 XT", "target_jpy": 100000, "current_jpy": 149800, "source": "価格.com/ジョーシン"},
-    {"name": "RTX 5070", "target_jpy": 100000, "current_jpy": 146510, "source": "価格.com/ECJOY"},
-    {"name": "RTX 5070 Ti", "target_jpy": 150000, "current_jpy": 234800, "source": "価格.com/NTT-X"},
-    {"name": "RTX 5080", "target_jpy": 220000, "current_jpy": 309800, "source": "楽天市場/ドスパラ（送料込み・在庫未検証）"}
+    {
+      "name": "DDR5 16GB",
+      "target_jpy": 20000,
+      "current_jpy": 36980,
+      "source": "ドスパラ"
+    },
+    {
+      "name": "DDR5 32GB",
+      "target_jpy": 30000,
+      "current_jpy": 69480,
+      "source": "ソフマップ"
+    },
+    {
+      "name": "DDR5 64GB",
+      "target_jpy": 50000,
+      "current_jpy": 159980,
+      "source": "ドスパラ"
+    },
+    {
+      "name": "SSD 1TB",
+      "target_jpy": 18000,
+      "current_jpy": 20108,
+      "source": "AliExpress EDILOCA公式（税込み表示なし）"
+    },
+    {
+      "name": "SSD 2TB",
+      "target_jpy": 20000,
+      "current_jpy": 38352,
+      "source": "AliExpress EDILOCA公式（税込み表示なし）"
+    },
+    {
+      "name": "SSD 4TB",
+      "target_jpy": 40000,
+      "current_jpy": 71800,
+      "source": "AliExpress EDILOCA公式（税込み表示なし）"
+    },
+    {
+      "name": "RX 9070",
+      "target_jpy": 90000,
+      "current_jpy": 129980,
+      "source": "価格.com/PC-IDEA"
+    },
+    {
+      "name": "RX 9070 XT",
+      "target_jpy": 100000,
+      "current_jpy": 149800,
+      "source": "価格.com/ジョーシン（在庫・送料未検証）"
+    },
+    {
+      "name": "RTX 5070",
+      "target_jpy": 100000,
+      "current_jpy": 147000,
+      "source": "電子問屋（送料込み）"
+    },
+    {
+      "name": "RTX 5070 Ti",
+      "target_jpy": 150000,
+      "current_jpy": 239800,
+      "source": "ドスパラ"
+    },
+    {
+      "name": "RTX 5080",
+      "target_jpy": 220000,
+      "current_jpy": 309800,
+      "source": "楽天市場/ドスパラ（送料総額未確定）"
+    }
   ]
 }
