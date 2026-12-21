@@ -22,19 +22,19 @@
     {
       "name": "SSD 1TB",
       "target_jpy": 18000,
-      "current_jpy": 20410,
+      "current_jpy": 21346,
       "source": "AliExpress EDILOCA公式（税込み表示なし）"
     },
     {
       "name": "SSD 2TB",
       "target_jpy": 20000,
-      "current_jpy": 38706,
+      "current_jpy": 39642,
       "source": "AliExpress EDILOCA公式（税込み表示なし）"
     },
     {
       "name": "SSD 4TB",
       "target_jpy": 40000,
-      "current_jpy": 72249,
+      "current_jpy": 73185,
       "source": "AliExpress EDILOCA公式（税込み表示なし）"
     },
     {
@@ -52,19 +52,19 @@
     {
       "name": "RTX 5070",
       "target_jpy": 100000,
-      "current_jpy": 144565,
-      "source": "価格.com/ECJOY!（送料未確認）"
+      "current_jpy": 147000,
+      "source": "価格.com/電子問屋（送料未確認）"
     },
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
       "current_jpy": 229800,
-      "source": "価格.com/駿河屋（在庫あり・送料無料〜）"
+      "source": "価格.com/駿河屋（送料未確認）"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 313465,
+      "current_jpy": 313377,
       "source": "価格.com/携帯空間（送料未確認）"
     }
   ]
