@@ -4,68 +4,68 @@
     {
       "name": "DDR5 16GB",
       "target_jpy": 20000,
-      "current_jpy": 36980,
-      "source": "ドスパラ"
+      "current_jpy": 34800,
+      "source": "価格.com/XPRICE（送料未確認）"
     },
     {
       "name": "DDR5 32GB",
       "target_jpy": 30000,
       "current_jpy": 69480,
-      "source": "ソフマップ"
+      "source": "価格.com/ソフマップ（送料未確認）"
     },
     {
       "name": "DDR5 64GB",
       "target_jpy": 50000,
-      "current_jpy": 159980,
-      "source": "ドスパラ"
+      "current_jpy": 139980,
+      "source": "価格.com/パソコン工房（送料未確認）"
     },
     {
       "name": "SSD 1TB",
       "target_jpy": 18000,
-      "current_jpy": 20108,
+      "current_jpy": 20410,
       "source": "AliExpress EDILOCA公式（税込み表示なし）"
     },
     {
       "name": "SSD 2TB",
       "target_jpy": 20000,
-      "current_jpy": 38352,
+      "current_jpy": 38706,
       "source": "AliExpress EDILOCA公式（税込み表示なし）"
     },
     {
       "name": "SSD 4TB",
       "target_jpy": 40000,
-      "current_jpy": 71800,
+      "current_jpy": 72249,
       "source": "AliExpress EDILOCA公式（税込み表示なし）"
     },
     {
       "name": "RX 9070",
       "target_jpy": 90000,
       "current_jpy": 129980,
-      "source": "価格.com/PC-IDEA"
+      "source": "価格.com/PC-IDEA（送料未確認）"
     },
     {
       "name": "RX 9070 XT",
       "target_jpy": 100000,
       "current_jpy": 149800,
-      "source": "価格.com/ジョーシン（在庫・送料未検証）"
+      "source": "価格.com/Joshin（送料未確認）"
     },
     {
       "name": "RTX 5070",
       "target_jpy": 100000,
-      "current_jpy": 147000,
-      "source": "電子問屋（送料込み）"
+      "current_jpy": 144565,
+      "source": "価格.com/ECJOY!（送料未確認）"
     },
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 239800,
-      "source": "ドスパラ"
+      "current_jpy": 229800,
+      "source": "価格.com/駿河屋（在庫あり・送料無料〜）"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 309800,
-      "source": "楽天市場/ドスパラ（送料総額未確定）"
+      "current_jpy": 313465,
+      "source": "価格.com/携帯空間（送料未確認）"
     }
   ]
 }
