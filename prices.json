@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-21",
+  "checked_date": "2026-12-22",
   "items": [
     {
       "name": "DDR5 16GB",
@@ -16,8 +16,8 @@
     {
       "name": "DDR5 64GB",
       "target_jpy": 50000,
-      "current_jpy": 139980,
-      "source": "価格.com/パソコン工房（送料未確認）"
+      "current_jpy": 149800,
+      "source": "価格.com/XPRICE（送料未確認）"
     },
     {
       "name": "SSD 1TB",
@@ -47,7 +47,7 @@
       "name": "RX 9070 XT",
       "target_jpy": 100000,
       "current_jpy": 149800,
-      "source": "価格.com/Joshin（送料未確認）"
+      "source": "価格.com/ドスパラ楽天市場店（送料未確認）"
     },
     {
       "name": "RTX 5070",
@@ -64,8 +64,8 @@
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 313377,
-      "source": "価格.com/携帯空間（送料未確認）"
+      "current_jpy": 309800,
+      "source": "価格.com/ドスパラ楽天市場店（送料未確認）"
     }
   ]
 }
