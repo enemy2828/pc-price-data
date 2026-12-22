@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-22",
+  "checked_date": "2026-12-23",
   "items": [
     {
       "name": "DDR5 16GB",
@@ -16,8 +16,8 @@
     {
       "name": "DDR5 64GB",
       "target_jpy": 50000,
-      "current_jpy": 139980,
-      "source": "価格.com/パソコン工房"
+      "current_jpy": 154828,
+      "source": "価格.com/Amazon.co.jp（販売元未確認）"
     },
     {
       "name": "SSD 1TB",
@@ -64,8 +64,8 @@
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 313029,
-      "source": "価格.com/携帯空間"
+      "current_jpy": 312929,
+      "source": "価格.com"
     }
   ]
 }
