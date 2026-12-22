@@ -5,7 +5,7 @@
       "name": "DDR5 16GB",
       "target_jpy": 20000,
       "current_jpy": 34800,
-      "source": "価格.com/XPRICE（送料無料）"
+      "source": "価格.com/XPRICE"
     },
     {
       "name": "DDR5 32GB",
@@ -17,7 +17,7 @@
       "name": "DDR5 64GB",
       "target_jpy": 50000,
       "current_jpy": 139980,
-      "source": "価格.com/パソコン工房（送料無料）"
+      "source": "価格.com/パソコン工房"
     },
     {
       "name": "SSD 1TB",
@@ -41,31 +41,31 @@
       "name": "RX 9070",
       "target_jpy": 90000,
       "current_jpy": 129980,
-      "source": "価格.com/PC-IDEA（送料無料）"
+      "source": "価格.com/PC-IDEA"
     },
     {
       "name": "RX 9070 XT",
       "target_jpy": 100000,
-      "current_jpy": 149800,
-      "source": "価格.com/ドスパラ（送料無料）"
+      "current_jpy": 134979,
+      "source": "価格.com/パソコン工房"
     },
     {
       "name": "RTX 5070",
       "target_jpy": 100000,
-      "current_jpy": 147000,
-      "source": "価格.com/電子問屋（送料無料）"
+      "current_jpy": 147799,
+      "source": "価格.com/EC-TOP"
     },
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 239800,
-      "source": "価格.com/ドスパラ（在庫あり最安）"
+      "current_jpy": 233800,
+      "source": "価格.com/駿河屋（在庫不明）"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 313111,
-      "source": "価格.com/携帯空間（送料無料）"
+      "current_jpy": 313029,
+      "source": "価格.com/携帯空間"
     }
   ]
 }
