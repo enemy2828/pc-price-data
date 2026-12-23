@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-23",
+  "checked_date": "2026-12-24",
   "items": [
     {
       "name": "DDR5 16GB",
@@ -10,8 +10,8 @@
     {
       "name": "DDR5 32GB",
       "target_jpy": 30000,
-      "current_jpy": 69480,
-      "source": "価格.com/ソフマップ（在庫・送料未確認）"
+      "current_jpy": 69800,
+      "source": "価格.com/XPRICE"
     },
     {
       "name": "DDR5 64GB",
@@ -22,20 +22,20 @@
     {
       "name": "SSD 1TB",
       "target_jpy": 18000,
-      "current_jpy": 19925,
-      "source": "AliExpress EDILOCA公式 EN870 7,400MB/s級外（税込み表示なし）"
+      "current_jpy": 23723,
+      "source": "AliExpress EDILOCA公式 EN880E 7,100MB/s級外（税込み表示なし）"
     },
     {
       "name": "SSD 2TB",
       "target_jpy": 20000,
-      "current_jpy": 36470,
-      "source": "AliExpress EDILOCA公式 EN870 7,400MB/s級外（税込み表示なし）"
+      "current_jpy": 44057,
+      "source": "AliExpress EDILOCA公式 EN880E 7,100MB/s級外（税込み表示なし）"
     },
     {
       "name": "SSD 4TB",
       "target_jpy": 40000,
-      "current_jpy": 71864,
-      "source": "AliExpress EDILOCA公式 EN880E（税込み表示なし）"
+      "current_jpy": 79981,
+      "source": "価格.com/パソコン工房 Kingston NV3"
     },
     {
       "name": "RX 9070",
@@ -47,7 +47,7 @@
       "name": "RX 9070 XT",
       "target_jpy": 100000,
       "current_jpy": 149800,
-      "source": "価格.com/Joshin web"
+      "source": "価格.com/楽天市場（販売元・送料未確認）"
     },
     {
       "name": "RTX 5070",
@@ -59,13 +59,13 @@
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
       "current_jpy": 233800,
-      "source": "価格.com/駿河屋"
+      "source": "価格.com/楽天市場（販売元・送料未確認）"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 316162,
-      "source": "価格.com（販売元・送料・在庫未確認）"
+      "current_jpy": 312519,
+      "source": "価格.com/携帯空間"
     }
   ]
 }
