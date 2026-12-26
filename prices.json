@@ -5,13 +5,13 @@
       "name": "DDR5 16GB",
       "target_jpy": 20000,
       "current_jpy": 34800,
-      "source": "価格.com/アキバe市場 AGI AGI560008UD238-D1-DT"
+      "source": "価格.com/XPRICE AGI AGI560008UD238-DT"
     },
     {
       "name": "DDR5 32GB",
       "target_jpy": 30000,
-      "current_jpy": 69800,
-      "source": "価格.com/XPRICE AGI AGI560016UD238-D1-DT"
+      "current_jpy": 69480,
+      "source": "価格.com/ソフマップ ADATA AD5U560016G-DT"
     },
     {
       "name": "DDR5 64GB",
@@ -28,20 +28,20 @@
     {
       "name": "SSD 2TB",
       "target_jpy": 20000,
-      "current_jpy": 45980,
-      "source": "価格.com/ドスパラ ADATA LEGEND 860S"
+      "current_jpy": 40980,
+      "source": "価格.com/パソコン工房 Kingston NV3 SNV3S/2000G"
     },
     {
       "name": "SSD 4TB",
       "target_jpy": 40000,
       "current_jpy": 79981,
-      "source": "価格.com/Amazon.co.jp ADATA LEGEND 860S（セラー未確認）"
+      "source": "価格.com/パソコン工房 Kingston NV3 SNV3S/4000G"
     },
     {
       "name": "RX 9070",
       "target_jpy": 90000,
-      "current_jpy": 152799,
-      "source": "価格.com/ソフマップ Sapphire PULSE"
+      "current_jpy": 144000,
+      "source": "価格.com/Amazon.co.jp ASRock Radeon RX 9070 Challenger 16G"
     },
     {
       "name": "RX 9070 XT",
@@ -58,14 +58,14 @@
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 233800,
-      "source": "価格.com/OCNオンラインショップ Colorful Battle AX SFF"
+      "current_jpy": 219800,
+      "source": "価格.com/ソフマップ GIGABYTE GV-N507TWF3OC-16GD"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 311897,
-      "source": "価格.com/携帯空間 GAINWARD Phoenix"
+      "current_jpy": 311737,
+      "source": "価格.com/携帯空間 GAINWARD Phoenix GS"
     }
   ]
 }
