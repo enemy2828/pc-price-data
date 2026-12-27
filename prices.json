@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-26",
+  "checked_date": "2026-12-27",
   "items": [
     {
       "name": "DDR5 16GB",
@@ -40,14 +40,14 @@
     {
       "name": "RX 9070",
       "target_jpy": 90000,
-      "current_jpy": 144000,
-      "source": "価格.com/Amazon.co.jp ASRock Radeon RX 9070 Challenger 16G"
+      "current_jpy": 144800,
+      "source": "価格.com/Amazon.co.jp ASRock Radeon RX 9070 Challenger 16GB"
     },
     {
       "name": "RX 9070 XT",
       "target_jpy": 100000,
-      "current_jpy": 149980,
-      "source": "価格.com/TSUKUMO PowerColor Red Devil"
+      "current_jpy": 159800,
+      "source": "価格.com/ドスパラ ASRock RX 9070 XT Challenger 16GB"
     },
     {
       "name": "RTX 5070",
@@ -58,14 +58,14 @@
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 219800,
-      "source": "価格.com/ソフマップ GIGABYTE GV-N507TWF3OC-16GD"
+      "current_jpy": 233800,
+      "source": "価格.com/OCNオンラインショップ Colorful GeForce RTX 5070 Ti Battle AX"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 311737,
-      "source": "価格.com/携帯空間 GAINWARD Phoenix GS"
+      "current_jpy": 309800,
+      "source": "価格.com/ドスパラ楽天市場店・ドスパラYahoo!店 Palit RTX 5080 Infinity 3 16GB"
     }
   ]
 }
