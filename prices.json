@@ -10,8 +10,8 @@
     {
       "name": "DDR5 32GB",
       "target_jpy": 30000,
-      "current_jpy": 69800,
-      "source": "価格.com/XPRICE AGI AGI560016UD238-DT"
+      "current_jpy": 69480,
+      "source": "価格.com/ソフマップ.com ADATA AD5U560016G-DT"
     },
     {
       "name": "DDR5 64GB",
@@ -22,14 +22,14 @@
     {
       "name": "SSD 1TB",
       "target_jpy": 18000,
-      "current_jpy": 24021,
+      "current_jpy": 24094,
       "source": "AliExpress/Bo Cheng Store Kingston NV3 6,000MB/s 送料無料"
     },
     {
       "name": "SSD 2TB",
       "target_jpy": 20000,
-      "current_jpy": 45980,
-      "source": "価格.com/ドスパラ ADATA LEGEND 860 SLEG-860-2000GCS 6,000MB/s"
+      "current_jpy": 41980,
+      "source": "価格.com/TSUKUMO Crucial P310 CT2000P310SSD8JP 7,000MB/s（実在庫・送料未確認）"
     },
     {
       "name": "SSD 4TB",
