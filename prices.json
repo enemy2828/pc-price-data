@@ -28,8 +28,8 @@
     {
       "name": "SSD 2TB",
       "target_jpy": 20000,
-      "current_jpy": 41980,
-      "source": "価格.com/TSUKUMO Crucial P310 CT2000P310SSD8JP 7,000MB/s（実在庫・送料未確認）"
+      "current_jpy": 46800,
+      "source": "価格.com/楽天市場 Crucial P310 2TB 7,000MB/s級（店舗詳細・実在庫・送料未確認）"
     },
     {
       "name": "SSD 4TB",
@@ -40,8 +40,8 @@
     {
       "name": "RX 9070",
       "target_jpy": 90000,
-      "current_jpy": 135000,
-      "source": "価格.com/Amazon.co.jp ASRock Radeon RX 9070 Challenger 16GB"
+      "current_jpy": 131111,
+      "source": "価格.com検索表示/Amazon.co.jp ASUS TUF-RX9070-O16G-GAMING（販売元未確認、製品集約最安144,800円と不一致）"
     },
     {
       "name": "RX 9070 XT",
@@ -64,8 +64,8 @@
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 311088,
-      "source": "価格.com/販売一丁目 GAINWARD GeForce RTX 5080 Phoenix"
+      "current_jpy": 309800,
+      "source": "価格.com検索表示/ドスパラ楽天市場店・ドスパラYahoo!店 Palit NE75080019T2-GB2035S Infinity 3（製品集約表示319,800円と不一致）"
     }
   ]
 }
