@@ -40,7 +40,7 @@
     {
       "name": "RX 9070",
       "target_jpy": 90000,
-      "current_jpy": 131000,
+      "current_jpy": 135000,
       "source": "価格.com/Amazon.co.jp ASRock Radeon RX 9070 Challenger 16GB"
     },
     {
@@ -64,8 +64,8 @@
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 311123,
-      "source": "価格.com/携帯空間 GAINWARD GeForce RTX 5080 Phoenix"
+      "current_jpy": 311088,
+      "source": "価格.com/販売一丁目 GAINWARD GeForce RTX 5080 Phoenix"
     }
   ]
 }
