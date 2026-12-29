@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-12-29",
+  "checked_date": "2026-12-30",
   "items": [
     {
       "name": "DDR5 16GB",
@@ -22,8 +22,8 @@
     {
       "name": "SSD 1TB",
       "target_jpy": 18000,
-      "current_jpy": 23980,
-      "source": "価格.com/ドスパラ MSI SPATIUM M450 PCIe 4.0 NVMe M.2 1TB V1"
+      "current_jpy": 21999,
+      "source": "価格.com/Amazon.co.jp掲載 MMOMENT M7000 1TB PCIe 4.0 読込7,000MB/s級（セラー未確認）"
     },
     {
       "name": "SSD 2TB",
@@ -40,8 +40,8 @@
     {
       "name": "RX 9070",
       "target_jpy": 90000,
-      "current_jpy": 131790,
-      "source": "価格.com製品集約/Amazon.co.jp ASRock Challenger RX 9070 16GB（販売元未確認）"
+      "current_jpy": 131111,
+      "source": "価格.com/Amazon.co.jp掲載 ASUS TUF Gaming RX 9070 16GB（セラー未確認）"
     },
     {
       "name": "RX 9070 XT",
@@ -59,7 +59,7 @@
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
       "current_jpy": 237800,
-      "source": "価格.com検索表示 GIGABYTE GV-N507TWF3OC-16GD（ショップ名未確認、製品集約最安244,800円と不一致）"
+      "source": "価格.com/Amazon.co.jp掲載 GIGABYTE GV-N507TWF3OC-16GD（セラー未確認）"
     },
     {
       "name": "RTX 5080",
