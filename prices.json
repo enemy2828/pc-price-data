@@ -10,8 +10,8 @@
     {
       "name": "DDR5 32GB",
       "target_jpy": 30000,
-      "current_jpy": 69800,
-      "source": "価格.com/XPRICE AGI AGI560016UD238-DT"
+      "current_jpy": 69480,
+      "source": "価格.com/ソフマップ ADATA AD5U560016G-DT DDR5-5600 16GBx2"
     },
     {
       "name": "DDR5 64GB",
@@ -34,14 +34,14 @@
     {
       "name": "SSD 4TB",
       "target_jpy": 40000,
-      "current_jpy": 78830,
-      "source": "価格.com検索表示/Amazon.co.jp Ediloca EN870 4TB 最大7,000MB/s（販売元未確認）"
+      "current_jpy": 79981,
+      "source": "価格.com/パソコン工房 Kingston NV3 4TB 6,000MB/s"
     },
     {
       "name": "RX 9070",
       "target_jpy": 90000,
-      "current_jpy": 131111,
-      "source": "価格.com検索表示/Amazon.co.jp ASUS TUF-RX9070-O16G-GAMING（販売元未確認、製品集約最安144,800円と不一致）"
+      "current_jpy": 131790,
+      "source": "価格.com製品集約/Amazon.co.jp ASRock Challenger RX 9070 16GB（販売元未確認）"
     },
     {
       "name": "RX 9070 XT",
@@ -58,8 +58,8 @@
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 233800,
-      "source": "価格.com/OCNオンラインショップ Colorful GeForce RTX 5070 Ti Battle AX"
+      "current_jpy": 237800,
+      "source": "価格.com検索表示 GIGABYTE GV-N507TWF3OC-16GD（ショップ名未確認、製品集約最安244,800円と不一致）"
     },
     {
       "name": "RTX 5080",
