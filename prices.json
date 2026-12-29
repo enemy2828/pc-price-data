@@ -10,8 +10,8 @@
     {
       "name": "DDR5 32GB",
       "target_jpy": 30000,
-      "current_jpy": 69480,
-      "source": "価格.com/ソフマップ ADATA AD5U560016G-DT DDR5-5600 16GBx2"
+      "current_jpy": 69800,
+      "source": "価格.com/XPRICE AGI AGI560016UD238-DT DDR5-5600 16GBx2"
     },
     {
       "name": "DDR5 64GB",
@@ -23,7 +23,7 @@
       "name": "SSD 1TB",
       "target_jpy": 18000,
       "current_jpy": 23980,
-      "source": "価格.com検索表示/Amazon.co.jp EASMT E880 1TB 最大7,000MB/s（販売元未確認）"
+      "source": "価格.com/ドスパラ MSI SPATIUM M450 PCIe 4.0 NVMe M.2 1TB V1"
     },
     {
       "name": "SSD 2TB",
