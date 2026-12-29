@@ -22,8 +22,8 @@
     {
       "name": "SSD 1TB",
       "target_jpy": 18000,
-      "current_jpy": 21999,
-      "source": "価格.com/Amazon.co.jp掲載 MMOMENT M7000 1TB PCIe 4.0 読込7,000MB/s級（セラー未確認）"
+      "current_jpy": 23980,
+      "source": "価格.com/Amazon.co.jp掲載 EASMT 1TB PCIe Gen4 最大7,000MB/s級（セラー未確認）"
     },
     {
       "name": "SSD 2TB",
@@ -40,8 +40,8 @@
     {
       "name": "RX 9070",
       "target_jpy": 90000,
-      "current_jpy": 131111,
-      "source": "価格.com/Amazon.co.jp掲載 ASUS TUF Gaming RX 9070 16GB（セラー未確認）"
+      "current_jpy": 131790,
+      "source": "価格.com検索表示 ASRock Radeon RX 9070 Challenger 16GB（ショップ未確認）"
     },
     {
       "name": "RX 9070 XT",
@@ -58,14 +58,14 @@
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 237800,
-      "source": "価格.com/Amazon.co.jp掲載 GIGABYTE GV-N507TWF3OC-16GD（セラー未確認）"
+      "current_jpy": 244800,
+      "source": "価格.com検索表示 GIGABYTE GV-N507TEAGLE OC-16GD（ショップ未確認）"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 309800,
-      "source": "価格.com検索表示/ドスパラ楽天市場店・ドスパラYahoo!店 Palit NE75080019T2-GB2035S Infinity 3（製品集約表示319,800円と不一致）"
+      "current_jpy": 319800,
+      "source": "価格.com検索表示 Palit NE75080019T2-GB2035S Infinity 3（ショップ未確認）"
     }
   ]
 }
