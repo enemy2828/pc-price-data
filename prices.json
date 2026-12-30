@@ -10,8 +10,8 @@
     {
       "name": "DDR5 32GB",
       "target_jpy": 30000,
-      "current_jpy": 69800,
-      "source": "価格.com/XPRICE AGI AGI560016UD238-DT DDR5-5600 16GBx2"
+      "current_jpy": 58968,
+      "source": "価格.com/ECJOY! KOWIN KWEU560032 DDR5-5600 16GBx2"
     },
     {
       "name": "DDR5 64GB",
@@ -23,19 +23,19 @@
       "name": "SSD 1TB",
       "target_jpy": 18000,
       "current_jpy": 23997,
-      "source": "価格.com/Amazon.co.jp Silicon Power SP700 1TB 読込7000MB/s級"
+      "source": "価格.com/エスピーディー Silicon Power SP700 1TB 読込7000MB/s級"
     },
     {
       "name": "SSD 2TB",
       "target_jpy": 20000,
       "current_jpy": 40980,
-      "source": "価格.com/PCワンズ Kingston NV3 2TB"
+      "source": "価格.com/パソコン工房 Kingston NV3 2TB"
     },
     {
       "name": "SSD 4TB",
       "target_jpy": 40000,
       "current_jpy": 79981,
-      "source": "価格.com/Amazon.co.jp Kingston NV3 4TB 6,000MB/s"
+      "source": "価格.com/パソコン工房 Kingston NV3 4TB 6,000MB/s"
     },
     {
       "name": "RX 9070",
@@ -53,19 +53,19 @@
       "name": "RTX 5070",
       "target_jpy": 100000,
       "current_jpy": 144980,
-      "source": "価格.com/ソフマップ ZOTAC GAMING GeForce RTX 5070 SOLID OC"
+      "source": "価格.com/ソフマップ ZOTAC GAMING GeForce RTX 5070 Twin Edge OC"
     },
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
       "current_jpy": 234800,
-      "source": "価格.com/Joshin Colorful iGame GeForce RTX 5070 Ti Ultra W OC"
+      "source": "価格.com/Joshin Colorful Battle AX GeForce RTX 5070 Ti"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
       "current_jpy": 319800,
-      "source": "価格.com/ドスパラ Palit GeForce RTX 5080 GamingPro"
+      "source": "価格.com/ドスパラ Palit GeForce RTX 5080 Infinity 3"
     }
   ]
 }
