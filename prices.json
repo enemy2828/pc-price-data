@@ -11,7 +11,7 @@
       "name": "DDR5 32GB",
       "target_jpy": 30000,
       "current_jpy": 69480,
-      "source": "価格.com/ソフマップ ADATA AD5U560016G-DT DDR5-5600 16GBx2"
+      "source": "価格.com/ソフマップ.com ADATA AD5U560016G-DT DDR5-5600 16GBx2"
     },
     {
       "name": "DDR5 64GB",
@@ -40,32 +40,32 @@
     {
       "name": "RX 9070",
       "target_jpy": 90000,
-      "current_jpy": 131111,
-      "source": "価格.com/Amazon.co.jp掲載 ASUS TUF Gaming RX 9070 16GB（セラー未確認）"
+      "current_jpy": 152799,
+      "source": "価格.com/ソフマップ.com SAPPHIRE PULSE Radeon RX 9070"
     },
     {
       "name": "RX 9070 XT",
       "target_jpy": 100000,
       "current_jpy": 159800,
-      "source": "価格.com検索表示 ASRock RX 9070 XT Challenger 16GB（ショップ未表示）"
+      "source": "価格.com/ドスパラ ASRock Challenger RX 9070 XT"
     },
     {
       "name": "RTX 5070",
       "target_jpy": 100000,
-      "current_jpy": 149980,
-      "source": "価格.com検索表示 ZOTAC RTX 5070 12GB（ショップ未表示）"
+      "current_jpy": 144980,
+      "source": "価格.com/ソフマップ.com ZOTAC GAMING GeForce RTX 5070 Twin Edge OC"
     },
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 237800,
-      "source": "価格.com/Amazon.co.jp掲載 GIGABYTE GV-N507TWF3OC-16GD（セラー未確認）"
+      "current_jpy": 234800,
+      "source": "価格.com/Joshin web Colorful GeForce RTX 5070 Ti NB EX-V"
     },
     {
       "name": "RTX 5080",
       "target_jpy": 220000,
-      "current_jpy": 309800,
-      "source": "価格.com/ドスパラ楽天市場店・Yahoo!店 Palit NE75080019T2-GB2035S Infinity 3"
+      "current_jpy": 319800,
+      "source": "価格.com/ドスパラ Palit GeForce RTX 5080 Infinity 3"
     }
   ]
 }
