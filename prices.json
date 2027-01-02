@@ -28,8 +28,8 @@
     {
       "name": "SSD 2TB",
       "target_jpy": 20000,
-      "current_jpy": 40980,
-      "source": "価格.com/パソコン工房 Kingston NV3 2TB"
+      "current_jpy": 45980,
+      "source": "価格.com/ドスパラ ADATA LEGEND 860 2TB 読込6,000MB/s"
     },
     {
       "name": "SSD 4TB",
@@ -53,13 +53,13 @@
       "name": "RTX 5070",
       "target_jpy": 100000,
       "current_jpy": 144980,
-      "source": "価格.com/ソフマップ ZOTAC GAMING GeForce RTX 5070 Twin Edge OC"
+      "source": "価格.com/パソコン工房 ZOTAC GAMING GeForce RTX 5070 Twin Edge OC"
     },
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 244800,
-      "source": "価格.com/ドスパラ GIGABYTE GeForce RTX 5070 Ti EAGLE OC SFF 16G"
+      "current_jpy": 240209,
+      "source": "価格.com/Amazon.co.jp GIGABYTE GeForce RTX 5070 Ti EAGLE OC SFF 16G（セラー未確認）"
     },
     {
       "name": "RTX 5080",
