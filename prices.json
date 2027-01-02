@@ -16,8 +16,8 @@
     {
       "name": "DDR5 64GB",
       "target_jpy": 50000,
-      "current_jpy": 149982,
-      "source": "価格.com/Amazon.co.jp CORSAIR VENGEANCE DDR5-5600 32GBx2（セラー未確認）"
+      "current_jpy": 155190,
+      "source": "価格.com/ヨドバシ.com Apacer DDR5-5600 32GBx2"
     },
     {
       "name": "SSD 1TB",
@@ -58,8 +58,8 @@
     {
       "name": "RTX 5070 Ti",
       "target_jpy": 150000,
-      "current_jpy": 240209,
-      "source": "価格.com/Amazon.co.jp GIGABYTE GeForce RTX 5070 Ti EAGLE OC SFF 16G（セラー未確認）"
+      "current_jpy": 244800,
+      "source": "価格.com/ドスパラ GIGABYTE GeForce RTX 5070 Ti EAGLE OC 16G"
     },
     {
       "name": "RTX 5080",
